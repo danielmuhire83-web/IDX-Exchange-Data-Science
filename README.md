@@ -7,6 +7,7 @@ An end-to-end machine learning pipeline and interactive Streamlit web applicatio
 ## 1. Repository Structure
 
 ```text
+california-avm/                 <-- GitHub repository root
 ├── .streamlit/
 │   └── config.toml
 ├── artifacts/
@@ -16,12 +17,13 @@ An end-to-end machine learning pipeline and interactive Streamlit web applicatio
 │   └── price_band_evaluation_summary.csv
 ├── assets/
 │   └── streamlit_dashboard_preview.png
-├── 01_data_ingestion_eda.ipynb
-├── 02_preprocessing.ipynb
-├── 03_baseline_models.ipynb
-├── 04_feature_engineering.ipynb
-├── 05_advanced_models.ipynb
-├── 06_evaluation.ipynb
+├── notebooks/                  <-- Your 01 through 06 .ipynb files live here
+│   ├── 01_data_ingestion_eda.ipynb
+│   ├── 02_preprocessing.ipynb
+│   ├── 03_baseline_models.ipynb
+│   ├── 04_feature_engineering.ipynb
+│   ├── 05_advanced_models.ipynb
+│   └── 06_evaluation.ipynb
 ├── app.py
 └── README.md
 ```
@@ -101,4 +103,5 @@ Open `http://localhost:8501` in a browser to use the interactive valuation engin
 * **Select Market Region:** Switch between California metro areas to dynamically recalculate Haversine hub distances and regional target-encoded benchmarks.
 * **Inspect Valuation & Cross-Metro Sensitivity:** View the predicted fair market value, ±8% MdAPE confidence interval, price per square foot, anchor map, and a live comparison chart showing how identical physical specs re-price across California regions.
 
-![California AVM Streamlit Dashboard](notebooks/assets/streamlit_dashboard_preview.png)
+![California AVM Streamlit Dashboard](Notebooks/assets/streamlit_dashboard_preview.png)
+
