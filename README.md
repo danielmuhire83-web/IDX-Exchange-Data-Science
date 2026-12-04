@@ -103,5 +103,5 @@ Open `http://localhost:8501` in a browser to use the interactive valuation engin
 * **Select Market Region:** Switch between California metro areas to dynamically recalculate Haversine hub distances and regional target-encoded benchmarks.
 * **Inspect Valuation & Cross-Metro Sensitivity:** View the predicted fair market value, ±8% MdAPE confidence interval, price per square foot, anchor map, and a live comparison chart showing how identical physical specs re-price across California regions.
 
-![California AVM Streamlit Dashboard](Notebooks/assets/streamlit_dashboard_preview.png)
+![California AVM Streamlit Dashboard](assets/streamlit_dashboard_preview.png)
 
